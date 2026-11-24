@@ -41,14 +41,4 @@ python tools/reproduce.py train --config repro/configs/patent_us_edge_org_codeII
 | `ICONIP/` | 现有论文与表图 |
 | `inference/` | Python API 和 JSON-lines Agent 适配器 |
 
-## 必须理解的复现边界
-
-- 论文目前有四数据集描述，也有 CN/IN/US/software 八任务消融。此归档保留全部，不混成一张“最优”主表。主 campaign 配置与历史 best-test-MRR catalog 配置在 JSON 中标明来源。历史 catalog 按 test MRR 选配置，存在测试集选择偏差。
-- 旧 checkpoint 保存器用 startswith 匹配，既漏存 `memory.*` 的节点/关系 GRU，也误删已训练的 `node_type_emb.weight`。原环境按 seed 重建也无法精确恢复已训练类型 embedding；旧 checkpoint 仅作为历史产物保留，推理入口明确拒绝。新保存器仅排除动态状态且完整保存参数，必须重新训练后使用。
-- 自定义 memory GRU 在 `@torch.no_grad()` 状态更新中没有梯度；本次未改变优化语义。历史指标仅作为原记录保留，未宣称整套实验已重训验证。
-- THGL inductive 可能为 temporal fallback；静态特征包含全图结构统计，存在未来信息风险；评估使用 20 个全节点均匀负例，未滤除已知正边。详见架构文档。
-- Agent 工具提供已有图词表内的关系边排序，不是聊天模型。新增实体须维护 ID/特征映射并重新构建模型；不能直接接收自然语言就预测。
-
 GitHub 代码仓库：<https://github.com/JsnowyXu/iconip2026>。仓库根目录对应本地 `iconip-master/`。
-
-审计额外发现：归档 Patent-US inductive 的 train/test 有 129 个重叠事件。新预处理按 test→validation→train 优先级排除重叠，并写入修复元数据；旧数据与指标保留。训练包装入口默认拒绝该旧划分。详见 `repro/patent_us_split_overlap.json`。
