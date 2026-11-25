@@ -195,3 +195,10 @@ dist/
 /vendor/ref/MENPC/PreProcess/NLPModel/word2vec-US-IPC.kv
 /vendor/ref/MENPC/PreProcess/NLPModel/word2vec-US-kdd-200K.kv
 /repro/data_audit_full.json
+/models/*/model.pt
+/models/*/entities.json
+/models/**/entities.json
+/models/.campaign.lock
+/deployment_packages/
+/models/registry.json
+/models/delivery.json

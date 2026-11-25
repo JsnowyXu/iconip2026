@@ -1,0 +1,14 @@
+{
+  "format_version": 1,
+  "status": "provisional",
+  "default_task": "patent_us_transductive",
+  "note": "Best-so-far epoch 4 preview only; eight final training runs continue separately.",
+  "tasks": {
+    "patent_us_transductive": {
+      "status": "ready",
+      "bundle": "patent_us_transductive",
+      "provisional": true,
+      "verification": "verification.json"
+    }
+  }
+}

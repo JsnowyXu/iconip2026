@@ -271,7 +271,7 @@ class Trainer:
             "memory.node_last_update",
             "memory.rel_memory",
             "memory.rel_last_update",
-            "recent_neighbors.",
+            "recent_neighbors",
             "community.community_memory",
             "community.community_last_update",
             "tgn_memory.memory",

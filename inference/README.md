@@ -1,5 +1,7 @@
 # 将 DHC 用作 Agent 工具
 
+**优先使用完整部署包**：四数据集八任务的可用状态见根目录 `models/registry.json`。新接口 `DHCTool.from_bundle(path)` / `DHCTool.from_registry(path)` 可脱离研究数据加载完整模型与在线状态，并提供 HTTP 服务。完整说明见 [DEPLOYMENT.md](../DEPLOYMENT.md)。下文 `DHCTool(run_dir)` 保留作为训练运行目录的兼容入口；它需要原任务数据和 replay。
+
 DHC 接收时序异构图节点、关系和时间，给候选目的节点打分。Agent 负责实体解析、候选生成和结果解释，工具负责图关系排序。分数为 logit 与 sigmoid(logit)，后者不是经过校准的现实概率。一个业务图需使用其自身的数据、关系模式和训练权重。
 
 ## 加载与调用

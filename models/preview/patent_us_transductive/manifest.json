@@ -1,0 +1,116 @@
+{
+  "format_version": 1,
+  "model_class": "dhc.models.dhc_model.DHCModel",
+  "model_kwargs": {
+    "num_nodes": 201321,
+    "num_rels": 4,
+    "num_node_types": 3,
+    "edge_feat_dim": 4,
+    "mem_dim": 128,
+    "rel_dim": 64,
+    "time_dim": 32,
+    "msg_dim": 128,
+    "community_dim": 128,
+    "num_communities": 64,
+    "num_multiclass": 0,
+    "num_multilabel": 609,
+    "use_relation_memory": true,
+    "use_community": true,
+    "community_assign_temperature": 1.0,
+    "community_assign_topk": 4,
+    "use_recent_neighbors": true,
+    "recent_neighbor_size": 16,
+    "use_edge_type_features": true,
+    "neighbor_aggregation": "attn"
+  },
+  "history_watermark": 1526918400.0,
+  "parameter_tensors": 75,
+  "parameter_count": 1108115,
+  "all_parameters_and_float_buffers_finite": true,
+  "snapshot_history": "train_val",
+  "run_args": {
+    "data": "/home/xuxj/2026/iconip-master/data/processed/tasks/patent_us_edge_org_codeIII_transductive.pt",
+    "out_dir": "/home/xuxj/2026/iconip-master/results/deployment_preview/patent_us_transductive",
+    "seed": 42,
+    "epochs": 20,
+    "batch_size": 384,
+    "lr": 0.0007,
+    "gpu_id": 1,
+    "early_stop_patience": 10,
+    "early_stop_min_delta": 0.0,
+    "monitor_metric": "val_mrr",
+    "task_type": "edge_transductive",
+    "mem_dim": 128,
+    "rel_dim": 64,
+    "time_dim": 32,
+    "msg_dim": 128,
+    "community_dim": 128,
+    "num_communities": 64,
+    "community_assign_temperature": 1.0,
+    "community_assign_topk": 4,
+    "no_recent_neighbors": false,
+    "recent_neighbor_size": 16,
+    "no_edge_type_features": false,
+    "no_relation_memory": false,
+    "no_community": false,
+    "lambda_cl": 0.05,
+    "lambda_community_entropy": 0.0,
+    "lambda_mc": 1.0,
+    "lambda_ml": 1.0,
+    "relation_loss_weights": "",
+    "ml_pos_weight": false,
+    "ml_pos_weight_max": 50.0,
+    "ml_pos_weight_power": 0.5,
+    "ml_threshold_search": false,
+    "ml_threshold_num_candidates": 99,
+    "ml_calib_max_nodes": 0,
+    "node_eval_max_nodes": 0,
+    "typed_negative_ratio": 0.1,
+    "popular_negative_ratio": 0.0,
+    "save_memory_artifacts": true,
+    "no_lightweight_checkpoint": false
+  },
+  "event_feature_encoder": {
+    "kind": "time_relation_types",
+    "time_origin": 1262620800.0,
+    "time_span": 315100800.0,
+    "relation_divisor": 3,
+    "node_type_divisor": 2.0,
+    "max_encoding_error": 5.960464477539063e-08,
+    "future_times_are_not_clipped": true
+  },
+  "provenance": {
+    "run_directory": "/home/xuxj/2026/iconip-master/results/deployment_preview/patent_us_transductive",
+    "best_epoch": 4,
+    "monitor_metric": "val_mrr",
+    "best_val": {
+      "val_mrr": 0.996588,
+      "precision_note": "Rounded value read from training log"
+    },
+    "test": null,
+    "run_status": "provisional_training_still_running",
+    "checkpoint_sha256": "81a27c4808938be1318e600a1d75b3736a63aabcdfaaf092d172e96fe9c31d55",
+    "source_data_sha256": "3b586501b4a96b1663daa3fbae2ebfa50af03f9ed74e44c783dc8e11de563970",
+    "selection": "provisional best-so-far checkpoint; full training is still running",
+    "historical_checkpoint_reused": false
+  },
+  "environment": {
+    "torch": "2.2.2",
+    "torch-geometric": "2.6.1",
+    "numpy": "1.23.3"
+  },
+  "files": {
+    "model.pt": {
+      "sha256": "6547e1208a4528eff2b2357c9f45d9b9f28713773035f57f77f16b7f24e9e87f",
+      "bytes": 546855046
+    },
+    "parameters.pt": {
+      "sha256": "d45575acec686e41ccb94517f872468b52199666cdf1ace5dd4b848af7984133",
+      "bytes": 4455138
+    },
+    "entities.json": {
+      "sha256": "92b1a7da3ba96f4cf3a90145d41e9c0ea3baeffbf67cf4958128e9926cb09715",
+      "bytes": 17253959
+    }
+  }
+}

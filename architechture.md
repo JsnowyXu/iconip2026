@@ -482,3 +482,11 @@ $$rank_i=1+\sum_{j=1}^{20}\mathbb1[s_{ij}^-\ge s_i^+],\quad MRR=\frac1n\sum_i1/r
 |DBLP/Amazon/Github|本次未全量重扫|以 raw_statistics.py 输出为准|不把 200k 处理子集冒充原始规模|
 
 专利统计表的 org 为 orgID 数，不是 applicant_name 数；一行专利会展开多种关系，不能把原始行数等同于异构图边数。原始文本特征、全流结构特征、目标关系事件及上下文窗口数量分别具有不同口径。
+
+## 18. 完整推理 checkpoint 与跨应用部署
+
+2026-11-25 增加独立部署格式，真实模型补齐范围为论文四数据集的八个任务。训练状态由 `models/registry.json` 记录；每个任务在验证 MRR 选出完整最佳权重后，重放 train+val，导出包括静态特征、全部节点/关系/社区/TGN 状态、最近邻缓存、事件计数和 TGN 未注册消息字典的快照，再运行严格加载、独立进程和 HTTP 测试。
+
+`parameters.pt` 保存全部神经网络参数，`model.pt` 保存参数与完整运行状态；`manifest.json` 保存构造参数、特征归一化、文件 SHA256、训练选择与来源数据指纹，`entities.json` 提供可用业务映射。应用通过 `DHCTool.from_bundle` 加载，无需原研究数据和历史 replay。在线观察事件后，也可导出完整会话包并继续一致推理。
+
+真实 Patent-US 第4轮当前最佳预览已经验证，但正式八任务不能因预览可用就标为全部完成。最终可用状态严格以 registry 的 ready 和 delivery 的 complete 为准。详细部署方法见根目录 DEPLOYMENT.md。

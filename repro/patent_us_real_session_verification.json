@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "scope": "real Patent-US trained checkpoint; automatic feature encoding and full online-state restoration",
+  "observation": {
+    "observed": true,
+    "history_watermark": 1527004800.0,
+    "observed_events_since_training_snapshot": 1
+  },
+  "result": {
+    "source_id": 25882,
+    "relation_id": 2,
+    "timestamp": 1527004800.0,
+    "history_watermark": 1527004800.0,
+    "ranked": [
+      {
+        "node_id": 2,
+        "logit": 4.3883490562438965,
+        "sigmoid_score": 0.9877311587333679
+      },
+      {
+        "node_id": 16,
+        "logit": 3.815793514251709,
+        "sigmoid_score": 0.9784542322158813
+      },
+      {
+        "node_id": 15,
+        "logit": 3.0707995891571045,
+        "sigmoid_score": 0.955672025680542
+      },
+      {
+        "node_id": 33,
+        "logit": 2.8928239345550537,
+        "sigmoid_score": 0.9474905729293823
+      },
+      {
+        "node_id": 42,
+        "logit": 2.6255319118499756,
+        "sigmoid_score": 0.9324867725372314
+      }
+    ]
+  }
+}

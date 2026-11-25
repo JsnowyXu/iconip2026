@@ -1,0 +1,1028 @@
+[
+  {
+    "path": "results/smoke/best_model.pt",
+    "has_node_type_embedding": true,
+    "has_memory_gru": true,
+    "keys": 80
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423/patent_in_edge_org_codeIII_inductive__mrr_topk4_lr7e4__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423/aminer_paper_citation_edge_inductive__rank_norel_lr5e4__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423/patent_cn_edge_org_codeIII_transductive__mrr_topk8_lr5e4__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423/aminer_paper_citation_edge_transductive__rank_norel_lr5e4__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423/thgl_software_edge_transductive__rank_topk8_lr5e4__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423/patent_in_edge_org_codeIII_inductive__mrr_topk8_lr5e4__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423/aminer_paper_citation_edge_transductive__rank_norel_topk8__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423/patent_cn_edge_org_codeIII_transductive__mrr_topk4_lr7e4__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423/thgl_software_edge_inductive__rank_no_edge_type__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423/dblp_edge_transductive__rank_topk8_lr5e4__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423/patent_in_edge_org_codeIII_transductive__mrr_topk4_lr7e4__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423/dblp_edge_inductive__rank_nocomm_lr5e4__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423/dblp_edge_inductive__rank_topk8_lr5e4__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423/patent_us_edge_org_codeIII_transductive__mrr_topk4_lr7e4__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 67
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423/patent_in_edge_org_codeIII_transductive__mrr_topk8_lr5e4__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423/dblp_edge_transductive__rank_topk4_lr1e3__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423/dblp_edge_transductive__rank_nocomm_lr5e4__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423/dblp_edge_inductive__rank_topk4_lr1e3__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423/aminer_paper_citation_edge_inductive__rank_norel_topk8__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423/thgl_software_edge_inductive__rank_topk8_lr5e4__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423/thgl_software_edge_transductive__rank_no_edge_type__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423/patent_us_edge_org_codeIII_transductive__mrr_topk8_lr5e4__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 67
+  },
+  {
+    "path": "results/best_config_module_ablation/patent_in_edge_org_codeIII_inductive__no_community__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_module_ablation/thgl_software_edge_transductive__no_edge_type__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_module_ablation/patent_cn_edge_org_codeIII_transductive__no_relation_memory__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_module_ablation/patent_in_edge_org_codeIII_inductive__no_edge_type__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_module_ablation/patent_in_edge_org_codeIII_transductive__no_community__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_module_ablation/patent_in_edge_org_codeIII_transductive__no_relation_memory__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_module_ablation/thgl_software_edge_inductive__no_edge_type__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_module_ablation/patent_us_edge_org_codeIII_transductive__no_edge_type__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 67
+  },
+  {
+    "path": "results/best_config_module_ablation/patent_us_edge_org_codeIII_inductive__no_edge_type__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 67
+  },
+  {
+    "path": "results/best_config_module_ablation/thgl_software_edge_transductive__no_community__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_module_ablation/patent_us_edge_org_codeIII_inductive__full__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 67
+  },
+  {
+    "path": "results/best_config_module_ablation/thgl_software_edge_transductive__no_relation_memory__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_module_ablation/patent_us_edge_org_codeIII_inductive__no_community__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 67
+  },
+  {
+    "path": "results/best_config_module_ablation/patent_us_edge_org_codeIII_inductive__no_relation_memory__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 67
+  },
+  {
+    "path": "results/best_config_module_ablation/patent_cn_edge_org_codeIII_transductive__no_community__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_module_ablation/patent_us_edge_org_codeIII_transductive__no_community__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 67
+  },
+  {
+    "path": "results/best_config_module_ablation/thgl_software_edge_transductive__full__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_module_ablation/thgl_software_edge_inductive__full__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_module_ablation/patent_in_edge_org_codeIII_inductive__no_relation_memory__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_module_ablation/patent_us_edge_org_codeIII_transductive__full__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 67
+  },
+  {
+    "path": "results/best_config_module_ablation/patent_cn_edge_org_codeIII_transductive__full__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_module_ablation/patent_in_edge_org_codeIII_transductive__full__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_module_ablation/patent_cn_edge_org_codeIII_transductive__no_edge_type__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_module_ablation/patent_cn_edge_org_codeIII_inductive__full__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_module_ablation/thgl_software_edge_inductive__no_community__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_module_ablation/thgl_software_edge_inductive__no_relation_memory__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_module_ablation/patent_cn_edge_org_codeIII_inductive__no_edge_type__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_module_ablation/patent_us_edge_org_codeIII_transductive__no_relation_memory__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 67
+  },
+  {
+    "path": "results/best_config_module_ablation/patent_in_edge_org_codeIII_transductive__no_edge_type__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_module_ablation/patent_cn_edge_org_codeIII_inductive__no_community__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_module_ablation/patent_in_edge_org_codeIII_inductive__full__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_module_ablation/patent_cn_edge_org_codeIII_inductive__no_relation_memory__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_inductive__sens_recent_neighbor_size_24__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_inductive__sens_typed_negative_ratio_0p05__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_transductive__sens_num_communities_96__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_in_edge_org_codeIII_inductive__sens_typed_negative_ratio_0p1__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_inductive__sens_recent_neighbor_size_16__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_transductive__sens_typed_negative_ratio_0p0__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_inductive__sens_recent_neighbor_size_8__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_transductive__sens_recent_neighbor_size_32__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_transductive__sens_neighbor_aggregation_mean__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_transductive__sens_popular_negative_ratio_0p0__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_transductive__sens_community_assign_topk_12__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_in_edge_org_codeIII_inductive__sens_typed_negative_ratio_0p05__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_inductive__sens_popular_negative_ratio_0p05__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_inductive__sens_community_assign_topk_4__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_transductive__sens_recent_neighbor_size_16__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_transductive__sens_num_communities_128__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_transductive__sens_community_assign_topk_8__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_in_edge_org_codeIII_inductive__sens_popular_negative_ratio_0p1__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_inductive__sens_community_assign_topk_12__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_in_edge_org_codeIII_inductive__sens_popular_negative_ratio_0p2__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_transductive__sens_popular_negative_ratio_0p2__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_transductive__sens_popular_negative_ratio_0p1__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_transductive__sens_community_assign_topk_0__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_transductive__sens_num_communities_32__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_transductive__sens_recent_neighbor_size_24__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_inductive__sens_num_communities_32__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_inductive__sens_neighbor_aggregation_mean__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_inductive__sens_community_assign_topk_8__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_in_edge_org_codeIII_inductive__sens_typed_negative_ratio_0p0__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_inductive__sens_typed_negative_ratio_0p2__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_transductive__sens_typed_negative_ratio_0p2__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_in_edge_org_codeIII_inductive__sens_popular_negative_ratio_0p0__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_inductive__sens_popular_negative_ratio_0p2__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_in_edge_org_codeIII_inductive__sens_popular_negative_ratio_0p05__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_transductive__sens_typed_negative_ratio_0p05__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_transductive__sens_typed_negative_ratio_0p1__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_inductive__sens_popular_negative_ratio_0p1__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_inductive__sens_typed_negative_ratio_0p0__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_inductive__sens_recent_neighbor_size_12__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_inductive__sens_community_assign_topk_0__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_transductive__sens_neighbor_aggregation_attn__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_inductive__sens_num_communities_16__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_inductive__sens_num_communities_64__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_inductive__sens_typed_negative_ratio_0p1__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_transductive__sens_num_communities_64__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_transductive__sens_recent_neighbor_size_8__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_transductive__sens_popular_negative_ratio_0p05__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_inductive__sens_num_communities_128__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_inductive__sens_popular_negative_ratio_0p0__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_transductive__sens_community_assign_topk_4__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_transductive__sens_num_communities_16__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_in_edge_org_codeIII_inductive__sens_typed_negative_ratio_0p2__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_inductive__sens_recent_neighbor_size_32__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_inductive__sens_num_communities_96__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_inductive__sens_neighbor_aggregation_attn__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/best_config_sensitivity/patent_cn_edge_org_codeIII_transductive__sens_recent_neighbor_size_12__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423_followup/patent_us_edge_org_codeIII_transductive__close_topk4_lr7e4_ap__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 67
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423_followup/patent_in_edge_org_codeIII_transductive__close_topk4_lr7e4_ap__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423_followup/patent_us_edge_org_codeIII_transductive__close_topk8_lr4e4_ap__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 67
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423_followup/thgl_software_edge_transductive__noetype_topk8_lr3e4__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423_followup/patent_in_edge_org_codeIII_transductive__close_topk8_lr4e4_ap__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423_followup/patent_in_edge_org_codeIII_transductive__close_topk8_lr5e4_ap__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423_followup/thgl_software_edge_transductive__noetype_topk0_lr7e4__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423_followup/thgl_software_edge_inductive__noetype_topk4_lr5e4__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423_followup/thgl_software_edge_inductive__noetype_topk0_lr7e4__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423_followup/patent_us_edge_org_codeIII_transductive__close_topk8_lr5e4_ap__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 67
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423_followup/thgl_software_edge_transductive__noetype_topk4_lr5e4__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/targeted_edge_tuning_20260423_followup/thgl_software_edge_inductive__noetype_topk8_lr3e4__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/aminer_dhc_formal/aminer_paper_citation_edge_transductive__seed42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/aminer_dhc_formal/aminer_paper_citation_edge_inductive__seed42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/aminer_dhc_formal/aminer_paper_node_multilabel__seed42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/aminer_dhc_formal/aminer_paper_coauthor_edge_transductive__seed42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/aminer_dhc_formal/aminer_paper_coauthor_edge_inductive__seed42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/patent_dhc_formal/patent_us_edge_org_codeIII_transductive__seed42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/patent_dhc_formal/patent_in_edge_org_codeIII_transductive__seed42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/patent_dhc_formal/patent_us_node_patent_multilabel__seed42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/patent_dhc_formal/patent_cn_edge_org_codeIII_inductive__seed42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/patent_dhc_formal/patent_in_edge_org_codeIII_inductive__seed42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/patent_dhc_formal/patent_us_edge_org_codeIII_inductive__seed42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/patent_dhc_formal/patent_in_node_patent_multilabel__seed42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/patent_dhc_formal/patent_cn_node_patent_multilabel__seed42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/patent_dhc_formal/patent_cn_edge_org_codeIII_transductive__seed42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/edge_only_formal/main/patent_us_edge_org_codeIII_transductive__seed42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 67
+  },
+  {
+    "path": "results/edge_only_formal/main/aminer_paper_citation_edge_transductive__seed42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/edge_only_formal/main/aminer_paper_citation_edge_inductive__seed42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/edge_only_formal/main/patent_in_edge_org_codeIII_transductive__seed42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/edge_only_formal/main/amazon_movies_edge_inductive__seed42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/edge_only_formal/main/amazon_movies_edge_transductive__seed42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/edge_only_formal/main/patent_cn_edge_org_codeIII_inductive__seed42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/edge_only_formal/main/patent_in_edge_org_codeIII_inductive__seed42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/edge_only_formal/main/dblp_edge_transductive__seed42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/edge_only_formal/main/patent_us_edge_org_codeIII_inductive__seed42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 67
+  },
+  {
+    "path": "results/edge_only_formal/main/dblp_edge_inductive__seed42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/edge_only_formal/main/thgl_software_edge_inductive__seed42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/edge_only_formal/main/patent_cn_edge_org_codeIII_transductive__seed42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/edge_only_formal/main/thgl_software_edge_transductive__seed42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/paper_dhc_formal/dblp_edge_transductive__full__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/paper_dhc_formal/amazon_movies_edge_inductive__full__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/paper_dhc_formal/amazon_movies_edge_transductive__full__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/paper_dhc_formal/amazon_movies_node_multilabel__full__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/paper_dhc_formal/dblp_node_multilabel__full__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/paper_dhc_formal/dblp_edge_inductive__full__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/edge_memory_ablation/dblp_edge_transductive__full__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/edge_memory_ablation/thgl_software_edge_transductive__no_edge_type__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/edge_memory_ablation/dblp_edge_transductive__no_edge_type__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/edge_memory_ablation/patent_in_edge_org_codeIII_transductive__no_edge_type_no_rel__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/edge_memory_ablation/aminer_paper_citation_edge_transductive__no_edge_type_no_rel__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/edge_memory_ablation/aminer_paper_citation_edge_transductive__full__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/edge_memory_ablation/thgl_software_edge_transductive__full__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/edge_memory_ablation/dblp_edge_transductive__no_edge_type_no_rel__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/edge_memory_ablation/patent_in_edge_org_codeIII_transductive__no_rel__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/edge_memory_ablation/patent_in_edge_org_codeIII_transductive__full__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/edge_memory_ablation/aminer_paper_citation_edge_transductive__no_rel__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/edge_memory_ablation/dblp_edge_transductive__no_rel__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/edge_memory_ablation/patent_in_edge_org_codeIII_transductive__no_edge_type__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  },
+  {
+    "path": "results/edge_memory_ablation/aminer_paper_citation_edge_transductive__no_edge_type__s42/best_model.pt",
+    "has_node_type_embedding": false,
+    "has_memory_gru": false,
+    "keys": 69
+  }
+]

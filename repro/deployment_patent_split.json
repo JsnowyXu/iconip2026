@@ -1,0 +1,30 @@
+{
+  "dataset": "data/deployment/patent_us_edge_org_codeIII_inductive.pt",
+  "split_overlap_repair": {
+    "priority": "test_then_validation_then_train",
+    "removed_train_entries": 129,
+    "removed_val_entries": 0,
+    "removed_test_duplicates": 0
+  },
+  "unseen_org_count": 156,
+  "splits": {
+    "train": {
+      "events": 863476,
+      "supervised": 302439,
+      "min_time": 1262620800.0,
+      "max_time": 1577116800.0
+    },
+    "val": {
+      "events": 61642,
+      "supervised": 61642,
+      "min_time": 1474300800.0,
+      "max_time": 1577116800.0
+    },
+    "test": {
+      "events": 131,
+      "supervised": 53,
+      "min_time": 1577721600.0,
+      "max_time": 1577721600.0
+    }
+  }
+}

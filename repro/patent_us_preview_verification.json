@@ -1,0 +1,95 @@
+{
+  "status": "PASS",
+  "metadata": {
+    "num_nodes": 201321,
+    "num_relations": 4,
+    "edge_feature_dim": 4,
+    "history_watermark": 1526918400.0,
+    "snapshot_history": "train_val",
+    "provenance": {
+      "run_directory": "/home/xuxj/2026/iconip-master/results/deployment_preview/patent_us_transductive",
+      "best_epoch": 4,
+      "monitor_metric": "val_mrr",
+      "best_val": {
+        "val_mrr": 0.996588,
+        "precision_note": "Rounded value read from training log"
+      },
+      "test": null,
+      "run_status": "provisional_training_still_running",
+      "checkpoint_sha256": "81a27c4808938be1318e600a1d75b3736a63aabcdfaaf092d172e96fe9c31d55",
+      "source_data_sha256": "3b586501b4a96b1663daa3fbae2ebfa50af03f9ed74e44c783dc8e11de563970",
+      "selection": "provisional best-so-far checkpoint; full training is still running",
+      "historical_checkpoint_reused": false
+    }
+  },
+  "query": {
+    "source_id": 25882,
+    "candidate_ids": [
+      2,
+      5,
+      6,
+      9,
+      10,
+      12,
+      13,
+      15,
+      16,
+      18,
+      20,
+      23,
+      25,
+      29,
+      33,
+      36,
+      40,
+      42,
+      45,
+      46
+    ],
+    "relation_id": 2,
+    "timestamp": 1527523200.0,
+    "top_k": 5
+  },
+  "result": {
+    "source_id": 25882,
+    "relation_id": 2,
+    "timestamp": 1527523200.0,
+    "history_watermark": 1526918400.0,
+    "ranked": [
+      {
+        "node_id": 2,
+        "logit": 4.307024955749512,
+        "sigmoid_score": 0.986705482006073
+      },
+      {
+        "node_id": 16,
+        "logit": 3.852334499359131,
+        "sigmoid_score": 0.9792112708091736
+      },
+      {
+        "node_id": 15,
+        "logit": 3.167266607284546,
+        "sigmoid_score": 0.9595836997032166
+      },
+      {
+        "node_id": 33,
+        "logit": 3.0238378047943115,
+        "sigmoid_score": 0.9536395072937012
+      },
+      {
+        "node_id": 42,
+        "logit": 2.7545390129089355,
+        "sigmoid_score": 0.9401692152023315
+      }
+    ]
+  },
+  "checks": [
+    "strict_parameter_and_buffer_load",
+    "checksums",
+    "no_dataset_dependency",
+    "repeatable_readonly_query",
+    "separate_process_cli",
+    "http_rank",
+    "http_invalid_id"
+  ]
+}

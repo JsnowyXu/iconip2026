@@ -1,0 +1,13 @@
+{
+  "scope": "synthetic model runtime and packaging checks; real task results tracked in models/registry.json",
+  "result": "PASS",
+  "checks": [
+    "complete_snapshot_load",
+    "state_continuation_after_observe",
+    "HTTP_and_CLI",
+    "isolated_tar_package_inference",
+    "host_RNG_preserved",
+    "invalid_timestamp_rejected",
+    "verified_feature_normalizer"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "scope": "real trained Patent-US model extracted as standalone application archive",
+  "archive": "/home/xuxj/2026/iconip-master/deployment_packages/patent_us_transductive_preview_v1.tar.gz",
+  "checks": [
+    "no research data/results directories",
+    "only packaged runtime imported",
+    "complete model and online state loaded",
+    "real example prediction exactly matches verified reference"
+  ]
+}

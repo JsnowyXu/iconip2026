@@ -1,0 +1,4 @@
+# Tested with Python 3.8.13. Use the same PyTorch/PyG versions for deployment.
+torch==2.2.2
+torch-geometric==2.6.1
+numpy==1.23.3
