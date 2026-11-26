@@ -21,3 +21,5 @@ python examples/http_client.py --bundle models/preview/patent_us_transductive
 
 完整四数据集八任务仍由训练控制器执行，其完成情况以 `models/registry.json` 和 `models/delivery.json` 为准。
 只有正式 registry 的八个任务全部 ready、delivery complete，才表示八个正式模型全部交付。
+
+2026-11-26 更新：八个正式模型现已全部完成，正式默认模型为第12轮。请使用 `models/release.json`；本目录仅保留历史预览。

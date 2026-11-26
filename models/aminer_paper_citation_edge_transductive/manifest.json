@@ -1,0 +1,128 @@
+{
+  "format_version": 1,
+  "model_class": "dhc.models.dhc_model.DHCModel",
+  "model_kwargs": {
+    "num_nodes": 265234,
+    "num_rels": 4,
+    "num_node_types": 3,
+    "edge_feat_dim": 2,
+    "mem_dim": 128,
+    "rel_dim": 64,
+    "time_dim": 32,
+    "msg_dim": 128,
+    "community_dim": 128,
+    "num_communities": 64,
+    "num_multiclass": 8,
+    "num_multilabel": 8,
+    "use_relation_memory": false,
+    "use_community": true,
+    "community_assign_temperature": 1.0,
+    "community_assign_topk": 4,
+    "use_recent_neighbors": true,
+    "recent_neighbor_size": 16,
+    "use_edge_type_features": true,
+    "neighbor_aggregation": "attn"
+  },
+  "history_watermark": 2011.0,
+  "parameter_tensors": 77,
+  "parameter_count": 1030338,
+  "all_parameters_and_float_buffers_finite": true,
+  "snapshot_history": "train_val",
+  "observed_events_since_training_snapshot": 0,
+  "run_args": {
+    "data": "/home/xuxj/2026/iconip-master/data/processed/paper_tasks/aminer_paper_citation_edge_transductive.pt",
+    "out_dir": "/home/xuxj/2026/iconip-master/results/deployment_training/aminer_paper_citation_edge_transductive",
+    "seed": 42,
+    "epochs": 20,
+    "batch_size": 256,
+    "lr": 0.0005,
+    "gpu_id": 1,
+    "early_stop_patience": 12,
+    "early_stop_min_delta": 0.0,
+    "monitor_metric": "val_mrr",
+    "task_type": "edge_transductive",
+    "mem_dim": 128,
+    "rel_dim": 64,
+    "time_dim": 32,
+    "msg_dim": 128,
+    "community_dim": 128,
+    "num_communities": 64,
+    "community_assign_temperature": 1.0,
+    "community_assign_topk": 4,
+    "no_recent_neighbors": false,
+    "recent_neighbor_size": 16,
+    "neighbor_aggregation": "attn",
+    "no_edge_type_features": false,
+    "no_relation_memory": true,
+    "no_community": false,
+    "lambda_cl": 0.05,
+    "lambda_community_entropy": 0.0,
+    "lambda_mc": 1.0,
+    "lambda_ml": 1.0,
+    "relation_loss_weights": "",
+    "ml_pos_weight": false,
+    "ml_pos_weight_max": 50.0,
+    "ml_pos_weight_power": 0.5,
+    "ml_threshold_search": false,
+    "ml_threshold_num_candidates": 99,
+    "ml_calib_max_nodes": 0,
+    "node_eval_max_nodes": 0,
+    "typed_negative_ratio": 0.0,
+    "popular_negative_ratio": 0.0,
+    "save_memory_artifacts": true,
+    "no_lightweight_checkpoint": false
+  },
+  "event_feature_encoder": {
+    "kind": "time_relation",
+    "time_origin": 0.0,
+    "time_span": 2012.0,
+    "relation_divisor": 3,
+    "node_type_divisor": 2.0,
+    "max_encoding_error": 5.960464477539063e-08,
+    "future_times_are_not_clipped": true
+  },
+  "provenance": {
+    "run_directory": "/home/xuxj/2026/iconip-master/results/deployment_training/aminer_paper_citation_edge_transductive",
+    "best_epoch": 9,
+    "monitor_metric": "val_mrr",
+    "best_val": {
+      "epoch": 9,
+      "loss": 0.13912317695345433,
+      "epoch_sec": 473.29156851768494,
+      "val_auc": 0.9490032227675194,
+      "val_ap": 0.4085077409861691,
+      "val_acc": 0.8913669196641367,
+      "val_mrr": 0.7065867188550337
+    },
+    "test": {
+      "auc": 0.9753333179027474,
+      "ap": 0.54064287639983,
+      "acc": 0.9533474776049033,
+      "mrr": 0.7826534915396302
+    },
+    "run_status": "completed",
+    "checkpoint_sha256": "3893e7cf551ea0ac820a223185f7a58cd54d6a234086383867044bdb724097dc",
+    "source_data_sha256": "6a561f28734768852574e21b2105727882cad96895d007d85b1ab3db41d16cc3",
+    "selection": "best validation epoch of this completed training run",
+    "historical_checkpoint_reused": false
+  },
+  "environment": {
+    "torch": "2.2.2",
+    "torch-geometric": "2.6.1",
+    "numpy": "1.23.3"
+  },
+  "files": {
+    "model.pt": {
+      "sha256": "5fa30d3a2a6ed3dcca04b5dad197658f00d102b9602cf39b7d0df09b88bb61da",
+      "bytes": 689567678
+    },
+    "parameters.pt": {
+      "sha256": "4282647dc77e0c786f226721aa983bed532b1924de809f008bfaa021ed750101",
+      "bytes": 4144546
+    },
+    "entities.json": {
+      "sha256": "5526f7c86d190383573c72d247e8127064707e688f881bee8ae1af05213168c6",
+      "bytes": 233
+    }
+  }
+}

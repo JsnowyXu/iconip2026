@@ -45,3 +45,11 @@ SHA256 manifest 共 2728 项，覆盖原始数据、处理数据、历史实验�
 已实际运行 US/CN/IN/software 原始统计；结果在 data/reports/raw_stats。Patent 新划分函数以重叠输入做了小例验证，确认 eval 优先去重并保留修复元数据。没有自动覆盖原有大图任务文件，也没有把旧指标标为修复后结果。
 
 本次未重新全量扫描 DBLP/Amazon/Github 原始记录；统计入口和原始文件均已提供。AMiner raw_stats 使用原归档完整扫描记录，不将其冒充本次新扫描。
+
+## 2026-11-26 正式八模型交付验收
+
+八个真实数据任务已全部训练、验证选优、完整状态导出并通过独立 CPU/CLI/HTTP 推理检查。最终参数/形状/有限值、SHA256、最佳 epoch 与完整 validation 历史一致性检查为 8/8 PASS，见 deployment_final_acceptance.json。
+
+正式默认为 Patent-US transductive epoch 12，取代历史 epoch 4 预览。独立解压正式默认模型及 THGL-software transductive v1 归档后，在没有研究 data/results 的应用目录运行，输出与对应参考完全一致，见 deployment_final_application_verification.json。固定模型清单及全部新指标为 models/release.json、models/RELEASE.md。
+
+上述新训练验收与本文件前面的 2026-11-09 归档审计分开记录。只有默认模型额外执行过真实事件自动编码和完整会话恢复测试，不将该额外测试冒充八个模型分别进行的测试；八个模型各自的严格加载、CLI 和 HTTP 证据均已保存。

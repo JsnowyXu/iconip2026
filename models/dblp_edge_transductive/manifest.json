@@ -1,0 +1,128 @@
+{
+  "format_version": 1,
+  "model_class": "dhc.models.dhc_model.DHCModel",
+  "model_kwargs": {
+    "num_nodes": 184938,
+    "num_rels": 2,
+    "num_node_types": 2,
+    "edge_feat_dim": 2,
+    "mem_dim": 128,
+    "rel_dim": 64,
+    "time_dim": 32,
+    "msg_dim": 128,
+    "community_dim": 128,
+    "num_communities": 64,
+    "num_multiclass": 3,
+    "num_multilabel": 4,
+    "use_relation_memory": true,
+    "use_community": true,
+    "community_assign_temperature": 1.0,
+    "community_assign_topk": 8,
+    "use_recent_neighbors": true,
+    "recent_neighbor_size": 16,
+    "use_edge_type_features": true,
+    "neighbor_aggregation": "attn"
+  },
+  "history_watermark": 2023.0,
+  "parameter_tensors": 77,
+  "parameter_count": 1027753,
+  "all_parameters_and_float_buffers_finite": true,
+  "snapshot_history": "train_val",
+  "observed_events_since_training_snapshot": 0,
+  "run_args": {
+    "data": "/home/xuxj/2026/iconip-master/data/processed/paper_tasks/dblp_edge_transductive.pt",
+    "out_dir": "/home/xuxj/2026/iconip-master/results/deployment_training/dblp_edge_transductive",
+    "seed": 42,
+    "epochs": 20,
+    "batch_size": 256,
+    "lr": 0.0005,
+    "gpu_id": 1,
+    "early_stop_patience": 10,
+    "early_stop_min_delta": 0.0,
+    "monitor_metric": "val_mrr",
+    "task_type": "edge_transductive",
+    "mem_dim": 128,
+    "rel_dim": 64,
+    "time_dim": 32,
+    "msg_dim": 128,
+    "community_dim": 128,
+    "num_communities": 64,
+    "community_assign_temperature": 1.0,
+    "community_assign_topk": 8,
+    "no_recent_neighbors": false,
+    "recent_neighbor_size": 16,
+    "neighbor_aggregation": "attn",
+    "no_edge_type_features": false,
+    "no_relation_memory": false,
+    "no_community": false,
+    "lambda_cl": 0.05,
+    "lambda_community_entropy": 0.0,
+    "lambda_mc": 1.0,
+    "lambda_ml": 1.0,
+    "relation_loss_weights": "",
+    "ml_pos_weight": false,
+    "ml_pos_weight_max": 50.0,
+    "ml_pos_weight_power": 0.5,
+    "ml_threshold_search": false,
+    "ml_threshold_num_candidates": 99,
+    "ml_calib_max_nodes": 0,
+    "node_eval_max_nodes": 0,
+    "typed_negative_ratio": 0.0,
+    "popular_negative_ratio": 0.0,
+    "save_memory_artifacts": true,
+    "no_lightweight_checkpoint": false
+  },
+  "event_feature_encoder": {
+    "kind": "time_relation",
+    "time_origin": 210.0,
+    "time_span": 1816.0,
+    "relation_divisor": 1,
+    "node_type_divisor": 2.0,
+    "max_encoding_error": 5.960464477539063e-08,
+    "future_times_are_not_clipped": true
+  },
+  "provenance": {
+    "run_directory": "/home/xuxj/2026/iconip-master/results/deployment_training/dblp_edge_transductive",
+    "best_epoch": 9,
+    "monitor_metric": "val_mrr",
+    "best_val": {
+      "epoch": 9,
+      "loss": 0.3496790556873206,
+      "epoch_sec": 107.78727889060974,
+      "val_auc": 0.9291467647698075,
+      "val_ap": 0.3229867537604756,
+      "val_acc": 0.9404060902447409,
+      "val_mrr": 0.6012656218143759
+    },
+    "test": {
+      "auc": 0.9004418858277736,
+      "ap": 0.27541660590449857,
+      "acc": 0.9476222995458142,
+      "mrr": 0.4997712537776276
+    },
+    "run_status": "completed",
+    "checkpoint_sha256": "33bdc2e7a62ca07e33de8e9acab7060e9e9c192f68d2f3693af2693ef14b1b33",
+    "source_data_sha256": "daae2d8f116eb32c497a3908f2cc180c4706dfb96471f15fb44d84b8b2a7e998",
+    "selection": "best validation epoch of this completed training run",
+    "historical_checkpoint_reused": false
+  },
+  "environment": {
+    "torch": "2.2.2",
+    "torch-geometric": "2.6.1",
+    "numpy": "1.23.3"
+  },
+  "files": {
+    "model.pt": {
+      "sha256": "d9baf58151fe0435596f88426e667d55dee9438d793ed99c94c7235e0c950c29",
+      "bytes": 440032702
+    },
+    "parameters.pt": {
+      "sha256": "a808e5cebe4e77f9535571e683389928635831d73039efd58e3e548cae15ffb3",
+      "bytes": 4134242
+    },
+    "entities.json": {
+      "sha256": "e0aea6a750f596b83cab4eb1cb22ac9acc4b1982eea29be35ad18859b1637401",
+      "bytes": 92
+    }
+  }
+}

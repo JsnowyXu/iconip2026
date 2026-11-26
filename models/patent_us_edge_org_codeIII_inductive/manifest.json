@@ -1,0 +1,128 @@
+{
+  "format_version": 1,
+  "model_class": "dhc.models.dhc_model.DHCModel",
+  "model_kwargs": {
+    "num_nodes": 201321,
+    "num_rels": 4,
+    "num_node_types": 3,
+    "edge_feat_dim": 4,
+    "mem_dim": 128,
+    "rel_dim": 64,
+    "time_dim": 32,
+    "msg_dim": 128,
+    "community_dim": 128,
+    "num_communities": 64,
+    "num_multiclass": 0,
+    "num_multilabel": 609,
+    "use_relation_memory": true,
+    "use_community": true,
+    "community_assign_temperature": 1.0,
+    "community_assign_topk": 0,
+    "use_recent_neighbors": true,
+    "recent_neighbor_size": 12,
+    "use_edge_type_features": true,
+    "neighbor_aggregation": "attn"
+  },
+  "history_watermark": 1577116800.0,
+  "parameter_tensors": 75,
+  "parameter_count": 1108115,
+  "all_parameters_and_float_buffers_finite": true,
+  "snapshot_history": "train_val",
+  "observed_events_since_training_snapshot": 0,
+  "run_args": {
+    "data": "/home/xuxj/2026/iconip-master/data/deployment/patent_us_edge_org_codeIII_inductive.pt",
+    "out_dir": "/home/xuxj/2026/iconip-master/results/deployment_training/patent_us_edge_org_codeIII_inductive",
+    "seed": 42,
+    "epochs": 20,
+    "batch_size": 512,
+    "lr": 0.001,
+    "gpu_id": 1,
+    "early_stop_patience": 7,
+    "early_stop_min_delta": 0.0,
+    "monitor_metric": "val_mrr",
+    "task_type": "edge_inductive",
+    "mem_dim": 128,
+    "rel_dim": 64,
+    "time_dim": 32,
+    "msg_dim": 128,
+    "community_dim": 128,
+    "num_communities": 64,
+    "community_assign_temperature": 1.0,
+    "community_assign_topk": 0,
+    "no_recent_neighbors": false,
+    "recent_neighbor_size": 12,
+    "neighbor_aggregation": "attn",
+    "no_edge_type_features": false,
+    "no_relation_memory": false,
+    "no_community": false,
+    "lambda_cl": 0.05,
+    "lambda_community_entropy": 0.0,
+    "lambda_mc": 1.0,
+    "lambda_ml": 1.0,
+    "relation_loss_weights": "",
+    "ml_pos_weight": false,
+    "ml_pos_weight_max": 50.0,
+    "ml_pos_weight_power": 0.5,
+    "ml_threshold_search": false,
+    "ml_threshold_num_candidates": 99,
+    "ml_calib_max_nodes": 0,
+    "node_eval_max_nodes": 0,
+    "typed_negative_ratio": 0.6,
+    "popular_negative_ratio": 0.2,
+    "save_memory_artifacts": true,
+    "no_lightweight_checkpoint": false
+  },
+  "event_feature_encoder": {
+    "kind": "time_relation_types",
+    "time_origin": 1262620800.0,
+    "time_span": 315100800.0,
+    "relation_divisor": 3,
+    "node_type_divisor": 2.0,
+    "max_encoding_error": 5.960464477539063e-08,
+    "future_times_are_not_clipped": true
+  },
+  "provenance": {
+    "run_directory": "/home/xuxj/2026/iconip-master/results/deployment_training/patent_us_edge_org_codeIII_inductive",
+    "best_epoch": 5,
+    "monitor_metric": "val_mrr",
+    "best_val": {
+      "epoch": 5,
+      "loss": 1.1642397244653548,
+      "epoch_sec": 290.5859885215759,
+      "val_auc": 0.9995406820566819,
+      "val_ap": 0.9883935104298988,
+      "val_acc": 0.9887329449154179,
+      "val_mrr": 0.9956414998431805
+    },
+    "test": {
+      "auc": 0.9995372018511925,
+      "ap": 0.9906186493580157,
+      "acc": 0.9847259658580413,
+      "mrr": 1.0
+    },
+    "run_status": "completed",
+    "checkpoint_sha256": "0849036b32709a2535b59913e14b374572b986b2e358daf56f1fea6fa0d02a07",
+    "source_data_sha256": "20599ca8f488eeb5f17068315e184c94929d55db3db9e0d27d0d5fee7fbf8118",
+    "selection": "best validation epoch of this completed training run",
+    "historical_checkpoint_reused": false
+  },
+  "environment": {
+    "torch": "2.2.2",
+    "torch-geometric": "2.6.1",
+    "numpy": "1.23.3"
+  },
+  "files": {
+    "model.pt": {
+      "sha256": "9ce38787ebb46276c42562d1b63b7d215fd3254822ab041e35d532cb1ce33b64",
+      "bytes": 500631046
+    },
+    "parameters.pt": {
+      "sha256": "66b1c704fc85a997e00be5ca426fbb64a7a3c56cd8c66c24d7fa186129ea6f5b",
+      "bytes": 4455138
+    },
+    "entities.json": {
+      "sha256": "5f8fa63dd32aaf52d448f54dd9769f060d6ceb9e9c26838db8f9f1f307b88866",
+      "bytes": 17253956
+    }
+  }
+}

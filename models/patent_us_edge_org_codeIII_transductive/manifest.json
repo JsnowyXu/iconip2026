@@ -1,0 +1,128 @@
+{
+  "format_version": 1,
+  "model_class": "dhc.models.dhc_model.DHCModel",
+  "model_kwargs": {
+    "num_nodes": 201321,
+    "num_rels": 4,
+    "num_node_types": 3,
+    "edge_feat_dim": 4,
+    "mem_dim": 128,
+    "rel_dim": 64,
+    "time_dim": 32,
+    "msg_dim": 128,
+    "community_dim": 128,
+    "num_communities": 64,
+    "num_multiclass": 0,
+    "num_multilabel": 609,
+    "use_relation_memory": true,
+    "use_community": true,
+    "community_assign_temperature": 1.0,
+    "community_assign_topk": 4,
+    "use_recent_neighbors": true,
+    "recent_neighbor_size": 16,
+    "use_edge_type_features": true,
+    "neighbor_aggregation": "attn"
+  },
+  "history_watermark": 1526918400.0,
+  "parameter_tensors": 75,
+  "parameter_count": 1108115,
+  "all_parameters_and_float_buffers_finite": true,
+  "snapshot_history": "train_val",
+  "observed_events_since_training_snapshot": 0,
+  "run_args": {
+    "data": "/home/xuxj/2026/iconip-master/data/processed/tasks/patent_us_edge_org_codeIII_transductive.pt",
+    "out_dir": "/home/xuxj/2026/iconip-master/results/reproduced/patent_us_edge_org_codeIII_transductive__mrr_topk4_lr7e4__s42",
+    "seed": 42,
+    "epochs": 20,
+    "batch_size": 384,
+    "lr": 0.0007,
+    "gpu_id": 1,
+    "early_stop_patience": 10,
+    "early_stop_min_delta": 0.0,
+    "monitor_metric": "val_mrr",
+    "task_type": "edge_transductive",
+    "mem_dim": 128,
+    "rel_dim": 64,
+    "time_dim": 32,
+    "msg_dim": 128,
+    "community_dim": 128,
+    "num_communities": 64,
+    "community_assign_temperature": 1.0,
+    "community_assign_topk": 4,
+    "no_recent_neighbors": false,
+    "recent_neighbor_size": 16,
+    "neighbor_aggregation": "attn",
+    "no_edge_type_features": false,
+    "no_relation_memory": false,
+    "no_community": false,
+    "lambda_cl": 0.05,
+    "lambda_community_entropy": 0.0,
+    "lambda_mc": 1.0,
+    "lambda_ml": 1.0,
+    "relation_loss_weights": "",
+    "ml_pos_weight": false,
+    "ml_pos_weight_max": 50.0,
+    "ml_pos_weight_power": 0.5,
+    "ml_threshold_search": false,
+    "ml_threshold_num_candidates": 99,
+    "ml_calib_max_nodes": 0,
+    "node_eval_max_nodes": 0,
+    "typed_negative_ratio": 0.1,
+    "popular_negative_ratio": 0.0,
+    "save_memory_artifacts": true,
+    "no_lightweight_checkpoint": false
+  },
+  "event_feature_encoder": {
+    "kind": "time_relation_types",
+    "time_origin": 1262620800.0,
+    "time_span": 315100800.0,
+    "relation_divisor": 3,
+    "node_type_divisor": 2.0,
+    "max_encoding_error": 5.960464477539063e-08,
+    "future_times_are_not_clipped": true
+  },
+  "provenance": {
+    "run_directory": "/home/xuxj/2026/iconip-master/results/reproduced/patent_us_edge_org_codeIII_transductive__mrr_topk4_lr7e4__s42",
+    "best_epoch": 12,
+    "monitor_metric": "val_mrr",
+    "best_val": {
+      "epoch": 12,
+      "loss": 0.3188112593764804,
+      "epoch_sec": 387.70988154411316,
+      "val_auc": 0.999677153436997,
+      "val_ap": 0.9908303938388426,
+      "val_acc": 0.9973591382799645,
+      "val_mrr": 0.9966224789266959
+    },
+    "test": {
+      "auc": 0.999658156575239,
+      "ap": 0.9898897287977267,
+      "acc": 0.9973376695840707,
+      "mrr": 0.9966043330623177
+    },
+    "run_status": "completed",
+    "checkpoint_sha256": "477a555ff24fd1b4e9c8df72a63e060696e6218f1b6b45c13921af7b5b6a30c5",
+    "source_data_sha256": "3b586501b4a96b1663daa3fbae2ebfa50af03f9ed74e44c783dc8e11de563970",
+    "selection": "best validation epoch of this completed training run",
+    "historical_checkpoint_reused": false
+  },
+  "environment": {
+    "torch": "2.2.2",
+    "torch-geometric": "2.6.1",
+    "numpy": "1.23.3"
+  },
+  "files": {
+    "model.pt": {
+      "sha256": "69487fceecd7b904d0253ba3fa64b9df297307fc00a3c98158d39726caa6a6ec",
+      "bytes": 546855046
+    },
+    "parameters.pt": {
+      "sha256": "1af9b8b9d7fb0befabcbea62e2650348cf78a415feea7d296cf4dad33742ea70",
+      "bytes": 4455138
+    },
+    "entities.json": {
+      "sha256": "92b1a7da3ba96f4cf3a90145d41e9c0ea3baeffbf67cf4958128e9926cb09715",
+      "bytes": 17253959
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "status": "PASS",
+  "expected_models": 8,
+  "accepted_models": 8,
+  "updated_at": "2026-11-26T04:01:15.960146+00:00",
+  "models": {
+    "patent_us_edge_org_codeIII_inductive": {
+      "status": "PASS",
+      "manifest_sha256": "9371c0614efae8804e041ba7d741c2ab144ab3ec927ae2b054c0dc2755701ce6",
+      "archive_sha256": "4a9fea4e46c55f4f2474859adb48f335c5fb1bb2785245a51cb8bbe8a91b36ad",
+      "parameters": 1108115,
+      "parameter_tensors": 75,
+      "best_epoch": 5,
+      "validation_mrr": 0.9956414998431805,
+      "test": {
+        "auc": 0.9995372018511925,
+        "ap": 0.9906186493580157,
+        "acc": 0.9847259658580413,
+        "mrr": 1.0
+      },
+      "checks": [
+        "all_bundle_and_archive_sha256",
+        "complete_parameter_names_shapes_and_finiteness",
+        "best_epoch_recomputed_from_validation_history",
+        "fresh_training_completed",
+        "train_val_snapshot_without_test_observations",
+        "independent_CLI_and_HTTP_evidence"
+      ]
+    },
+    "patent_us_edge_org_codeIII_transductive": {
+      "status": "PASS",
+      "manifest_sha256": "dda575e6e7778ed89a690c5ec4b850524eb2756dd0728c735584dd8454a3f691",
+      "archive_sha256": "ec1b317b699e0845e36277c60a36cb827218286808a1e3f597551fb3f4b0aabb",
+      "parameters": 1108115,
+      "parameter_tensors": 75,
+      "best_epoch": 12,
+      "validation_mrr": 0.9966224789266959,
+      "test": {
+        "auc": 0.999658156575239,
+        "ap": 0.9898897287977267,
+        "acc": 0.9973376695840707,
+        "mrr": 0.9966043330623177
+      },
+      "checks": [
+        "all_bundle_and_archive_sha256",
+        "complete_parameter_names_shapes_and_finiteness",
+        "best_epoch_recomputed_from_validation_history",
+        "fresh_training_completed",
+        "train_val_snapshot_without_test_observations",
+        "independent_CLI_and_HTTP_evidence"
+      ]
+    },
+    "aminer_paper_citation_edge_inductive": {
+      "status": "PASS",
+      "manifest_sha256": "b84b9d9b758737a08bce62d82e03bff4e688d4b0a123a0d27862bf9c586f0a44",
+      "archive_sha256": "04d150b50c832f41e5ae8d1bba3da8b47cb919a2e04820ca4749f4e77c2e2966",
+      "parameters": 1030338,
+      "parameter_tensors": 77,
+      "best_epoch": 2,
+      "validation_mrr": 0.6765161975660667,
+      "test": {
+        "auc": 0.9750553772339218,
+        "ap": 0.5327046585463643,
+        "acc": 0.9292163442088479,
+        "mrr": 0.7797929011684633
+      },
+      "checks": [
+        "all_bundle_and_archive_sha256",
+        "complete_parameter_names_shapes_and_finiteness",
+        "best_epoch_recomputed_from_validation_history",
+        "fresh_training_completed",
+        "train_val_snapshot_without_test_observations",
+        "independent_CLI_and_HTTP_evidence"
+      ]
+    },
+    "aminer_paper_citation_edge_transductive": {
+      "status": "PASS",
+      "manifest_sha256": "d9cbeeb46d083de6077ac229e49f8ad774498c5c9c68679fb3766cf61a9e284f",
+      "archive_sha256": "7d96566bccbc25d0ce8f4641db31b52d1b0708600645d5e67ec24082dd18bb2c",
+      "parameters": 1030338,
+      "parameter_tensors": 77,
+      "best_epoch": 9,
+      "validation_mrr": 0.7065867188550337,
+      "test": {
+        "auc": 0.9753333179027474,
+        "ap": 0.54064287639983,
+        "acc": 0.9533474776049033,
+        "mrr": 0.7826534915396302
+      },
+      "checks": [
+        "all_bundle_and_archive_sha256",
+        "complete_parameter_names_shapes_and_finiteness",
+        "best_epoch_recomputed_from_validation_history",
+        "fresh_training_completed",
+        "train_val_snapshot_without_test_observations",
+        "independent_CLI_and_HTTP_evidence"
+      ]
+    },
+    "dblp_edge_inductive": {
+      "status": "PASS",
+      "manifest_sha256": "db8c458392afb3703125d93796e15cb7fce1a90ab8817e4f0b9c03671b4be6ae",
+      "archive_sha256": "7194c8e7f1e12d5c0d596e185ad48d73219dcda7e6f67cbb0694ec34a3cb8a76",
+      "parameters": 1027753,
+      "parameter_tensors": 77,
+      "best_epoch": 13,
+      "validation_mrr": 0.6271244358884024,
+      "test": {
+        "auc": 0.9824237978472525,
+        "ap": 0.6231998330813548,
+        "acc": 0.9580762750411613,
+        "mrr": 0.8502578590968205
+      },
+      "checks": [
+        "all_bundle_and_archive_sha256",
+        "complete_parameter_names_shapes_and_finiteness",
+        "best_epoch_recomputed_from_validation_history",
+        "fresh_training_completed",
+        "train_val_snapshot_without_test_observations",
+        "independent_CLI_and_HTTP_evidence"
+      ]
+    },
+    "dblp_edge_transductive": {
+      "status": "PASS",
+      "manifest_sha256": "1f1c1ff2cc8cf67db11fddf448b686b05202e9ddd7d2c66424652ea01a425187",
+      "archive_sha256": "fd622f91a0e8cc2330f457c3abdc3bb989d0aefab48c754e8744c76426ae2abf",
+      "parameters": 1027753,
+      "parameter_tensors": 77,
+      "best_epoch": 9,
+      "validation_mrr": 0.6012656218143759,
+      "test": {
+        "auc": 0.9004418858277736,
+        "ap": 0.27541660590449857,
+        "acc": 0.9476222995458142,
+        "mrr": 0.4997712537776276
+      },
+      "checks": [
+        "all_bundle_and_archive_sha256",
+        "complete_parameter_names_shapes_and_finiteness",
+        "best_epoch_recomputed_from_validation_history",
+        "fresh_training_completed",
+        "train_val_snapshot_without_test_observations",
+        "independent_CLI_and_HTTP_evidence"
+      ]
+    },
+    "thgl_software_edge_transductive": {
+      "status": "PASS",
+      "manifest_sha256": "f929a6c75a2687259ff5e2078147fd61373cbe2437ca120a637e5c41c8da3d28",
+      "archive_sha256": "e4d558264a86b1a3a40906bd5fae849f5ff9bf69b7ff93fe61f4213568325e33",
+      "parameters": 1027402,
+      "parameter_tensors": 77,
+      "best_epoch": 1,
+      "validation_mrr": 0.7852008313860067,
+      "test": {
+        "auc": 0.9779090988477267,
+        "ap": 0.6216184926642179,
+        "acc": 0.9396234523138076,
+        "mrr": 0.8220224995431525
+      },
+      "checks": [
+        "all_bundle_and_archive_sha256",
+        "complete_parameter_names_shapes_and_finiteness",
+        "best_epoch_recomputed_from_validation_history",
+        "fresh_training_completed",
+        "train_val_snapshot_without_test_observations",
+        "independent_CLI_and_HTTP_evidence"
+      ]
+    },
+    "thgl_software_edge_inductive": {
+      "status": "PASS",
+      "manifest_sha256": "36d8494f7301f5d47245079a801df9bd30fb829e96c08a8a1d72a1279862f767",
+      "archive_sha256": "b934be18fc5e28db8f17f0ea4cfe04914106d468243e16d7999efd9aaf3d24a7",
+      "parameters": 1027402,
+      "parameter_tensors": 77,
+      "best_epoch": 5,
+      "validation_mrr": 0.7645208250043605,
+      "test": {
+        "auc": 0.9192605296168781,
+        "ap": 0.2272267433895565,
+        "acc": 0.9175617096471368,
+        "mrr": 0.5569789284395972
+      },
+      "checks": [
+        "all_bundle_and_archive_sha256",
+        "complete_parameter_names_shapes_and_finiteness",
+        "best_epoch_recomputed_from_validation_history",
+        "fresh_training_completed",
+        "train_val_snapshot_without_test_observations",
+        "independent_CLI_and_HTTP_evidence"
+      ]
+    }
+  }
+}

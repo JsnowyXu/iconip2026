@@ -1,0 +1,128 @@
+{
+  "format_version": 1,
+  "model_class": "dhc.models.dhc_model.DHCModel",
+  "model_kwargs": {
+    "num_nodes": 681927,
+    "num_rels": 14,
+    "num_node_types": 4,
+    "edge_feat_dim": 2,
+    "mem_dim": 128,
+    "rel_dim": 64,
+    "time_dim": 32,
+    "msg_dim": 128,
+    "community_dim": 128,
+    "num_communities": 64,
+    "num_multiclass": 4,
+    "num_multilabel": 4,
+    "use_relation_memory": true,
+    "use_community": true,
+    "community_assign_temperature": 1.0,
+    "community_assign_topk": 0,
+    "use_recent_neighbors": true,
+    "recent_neighbor_size": 24,
+    "use_edge_type_features": false,
+    "neighbor_aggregation": "attn"
+  },
+  "history_watermark": 1706448384.0,
+  "parameter_tensors": 77,
+  "parameter_count": 1027402,
+  "all_parameters_and_float_buffers_finite": true,
+  "snapshot_history": "train_val",
+  "observed_events_since_training_snapshot": 0,
+  "run_args": {
+    "data": "/home/xuxj/2026/iconip-master/data/processed/tgb2_tasks/thgl_software_edge_transductive.pt",
+    "out_dir": "/home/xuxj/2026/iconip-master/results/deployment_training/thgl_software_edge_transductive",
+    "seed": 42,
+    "epochs": 20,
+    "batch_size": 128,
+    "lr": 0.001,
+    "gpu_id": 2,
+    "early_stop_patience": 10,
+    "early_stop_min_delta": 0.0,
+    "monitor_metric": "val_mrr",
+    "task_type": "edge_transductive",
+    "mem_dim": 128,
+    "rel_dim": 64,
+    "time_dim": 32,
+    "msg_dim": 128,
+    "community_dim": 128,
+    "num_communities": 64,
+    "community_assign_temperature": 1.0,
+    "community_assign_topk": 0,
+    "no_recent_neighbors": false,
+    "recent_neighbor_size": 24,
+    "neighbor_aggregation": "attn",
+    "no_edge_type_features": true,
+    "no_relation_memory": false,
+    "no_community": false,
+    "lambda_cl": 0.05,
+    "lambda_community_entropy": 0.0,
+    "lambda_mc": 1.0,
+    "lambda_ml": 1.0,
+    "relation_loss_weights": "",
+    "ml_pos_weight": false,
+    "ml_pos_weight_max": 50.0,
+    "ml_pos_weight_power": 0.5,
+    "ml_threshold_search": false,
+    "ml_threshold_num_candidates": 99,
+    "ml_calib_max_nodes": 0,
+    "node_eval_max_nodes": 0,
+    "typed_negative_ratio": 0.2,
+    "popular_negative_ratio": 0.1,
+    "save_memory_artifacts": true,
+    "no_lightweight_checkpoint": false
+  },
+  "event_feature_encoder": {
+    "kind": "time_relation",
+    "time_origin": 1704085248.0,
+    "time_span": 2678400.0,
+    "relation_divisor": 13,
+    "node_type_divisor": 2.0,
+    "max_encoding_error": 5.960464477539063e-08,
+    "future_times_are_not_clipped": true
+  },
+  "provenance": {
+    "run_directory": "/home/xuxj/2026/iconip-master/results/deployment_training/thgl_software_edge_transductive",
+    "best_epoch": 1,
+    "monitor_metric": "val_mrr",
+    "best_val": {
+      "epoch": 1,
+      "loss": 1.0539969732024548,
+      "epoch_sec": 2977.415184736252,
+      "val_auc": 0.9719014528062513,
+      "val_ap": 0.5549796318000366,
+      "val_acc": 0.9199897617230641,
+      "val_mrr": 0.7852008313860067
+    },
+    "test": {
+      "auc": 0.9779090988477267,
+      "ap": 0.6216184926642179,
+      "acc": 0.9396234523138076,
+      "mrr": 0.8220224995431525
+    },
+    "run_status": "completed",
+    "checkpoint_sha256": "0341bd34740d2efb3e13740c08274045172454bb5a622361d1b366065e4e2d58",
+    "source_data_sha256": "ccf211e79c8df6c9410162e024468c460397ff6749e90376c89f08324a9d6dea",
+    "selection": "best validation epoch of this completed training run",
+    "historical_checkpoint_reused": false
+  },
+  "environment": {
+    "torch": "2.2.2",
+    "torch-geometric": "2.6.1",
+    "numpy": "1.23.3"
+  },
+  "files": {
+    "model.pt": {
+      "sha256": "00fe70374529d7c18025dfbf2ddf40b976a293d6847dd2466cc2827ec23bfb0d",
+      "bytes": 1712843646
+    },
+    "parameters.pt": {
+      "sha256": "4a652633abc8e34b862581abed280646a4071ceadca1f064e9b3b5cab6806485",
+      "bytes": 4132834
+    },
+    "entities.json": {
+      "sha256": "9197c8ff21de016c869ae56b985cb2b7c36caa3a0a99d6cfb7acba2f19dfc0c0",
+      "bytes": 101
+    }
+  }
+}

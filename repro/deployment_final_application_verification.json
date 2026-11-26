@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "default_registry": "models/release.json",
+  "default_best_epoch": 12,
+  "models_accepted": 8,
+  "isolated_final_archives": {
+    "patent_us_edge_org_codeIII_transductive": "PASS: formal v1 archive predicts identically in an isolated application directory",
+    "thgl_software_edge_transductive": "PASS: formal v1 archive predicts identically in an isolated application directory"
+  }
+}

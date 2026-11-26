@@ -3,7 +3,7 @@
 独立研究归档与可运行复现项目。原始来源为 `dyn_relation_memory`，整理日期 2026-11-09。
 本地归档包含原代码、全部已存在的处理数据、历史模型、实验报告和原始数据副本；GitHub 版本包含源码、配置、指标与文档，大体积数据通过离线副本提供。
 
-2026-11-25 推理模型补齐：四数据集八个任务的新训练与验证状态见 `models/registry.json`，只有 `ready` 可用于部署。完整模型包包含全部权重、静态特征、时序记忆、消息缓存和业务映射，可独立移入其他应用，无需训练数据或历史 replay。默认模型为 Patent-US transductive；使用方式与交付格式见 [DEPLOYMENT.md](DEPLOYMENT.md)。
+2026-11-26 已补齐四数据集八个正式模型，全部通过独立推理验收。固定交付索引见 `models/release.json`，完整结果见 [models/RELEASE.md](models/RELEASE.md)。完整模型包包含全部权重、静态特征、时序记忆、消息缓存及可用的业务映射，可独立移入其他应用，无需训练数据或历史 replay。默认模型为 Patent-US transductive；使用方式与交付格式见 [DEPLOYMENT.md](DEPLOYMENT.md)。
 
 ## 快速开始
 

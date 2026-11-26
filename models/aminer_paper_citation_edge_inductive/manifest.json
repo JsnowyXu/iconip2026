@@ -1,0 +1,128 @@
+{
+  "format_version": 1,
+  "model_class": "dhc.models.dhc_model.DHCModel",
+  "model_kwargs": {
+    "num_nodes": 265234,
+    "num_rels": 4,
+    "num_node_types": 3,
+    "edge_feat_dim": 2,
+    "mem_dim": 128,
+    "rel_dim": 64,
+    "time_dim": 32,
+    "msg_dim": 128,
+    "community_dim": 128,
+    "num_communities": 64,
+    "num_multiclass": 8,
+    "num_multilabel": 8,
+    "use_relation_memory": false,
+    "use_community": true,
+    "community_assign_temperature": 1.0,
+    "community_assign_topk": 4,
+    "use_recent_neighbors": true,
+    "recent_neighbor_size": 16,
+    "use_edge_type_features": true,
+    "neighbor_aggregation": "attn"
+  },
+  "history_watermark": 2012.0,
+  "parameter_tensors": 77,
+  "parameter_count": 1030338,
+  "all_parameters_and_float_buffers_finite": true,
+  "snapshot_history": "train_val",
+  "observed_events_since_training_snapshot": 0,
+  "run_args": {
+    "data": "/home/xuxj/2026/iconip-master/data/processed/paper_tasks/aminer_paper_citation_edge_inductive.pt",
+    "out_dir": "/home/xuxj/2026/iconip-master/results/deployment_training/aminer_paper_citation_edge_inductive",
+    "seed": 42,
+    "epochs": 20,
+    "batch_size": 256,
+    "lr": 0.0005,
+    "gpu_id": 1,
+    "early_stop_patience": 12,
+    "early_stop_min_delta": 0.0,
+    "monitor_metric": "val_mrr",
+    "task_type": "edge_inductive",
+    "mem_dim": 128,
+    "rel_dim": 64,
+    "time_dim": 32,
+    "msg_dim": 128,
+    "community_dim": 128,
+    "num_communities": 64,
+    "community_assign_temperature": 1.0,
+    "community_assign_topk": 4,
+    "no_recent_neighbors": false,
+    "recent_neighbor_size": 16,
+    "neighbor_aggregation": "attn",
+    "no_edge_type_features": false,
+    "no_relation_memory": true,
+    "no_community": false,
+    "lambda_cl": 0.05,
+    "lambda_community_entropy": 0.0,
+    "lambda_mc": 1.0,
+    "lambda_ml": 1.0,
+    "relation_loss_weights": "",
+    "ml_pos_weight": false,
+    "ml_pos_weight_max": 50.0,
+    "ml_pos_weight_power": 0.5,
+    "ml_threshold_search": false,
+    "ml_threshold_num_candidates": 99,
+    "ml_calib_max_nodes": 0,
+    "node_eval_max_nodes": 0,
+    "typed_negative_ratio": 0.0,
+    "popular_negative_ratio": 0.0,
+    "save_memory_artifacts": true,
+    "no_lightweight_checkpoint": false
+  },
+  "event_feature_encoder": {
+    "kind": "time_relation",
+    "time_origin": 0.0,
+    "time_span": 2012.0,
+    "relation_divisor": 3,
+    "node_type_divisor": 2.0,
+    "max_encoding_error": 5.960464477539063e-08,
+    "future_times_are_not_clipped": true
+  },
+  "provenance": {
+    "run_directory": "/home/xuxj/2026/iconip-master/results/deployment_training/aminer_paper_citation_edge_inductive",
+    "best_epoch": 2,
+    "monitor_metric": "val_mrr",
+    "best_val": {
+      "epoch": 2,
+      "loss": 0.18218762669627414,
+      "epoch_sec": 465.5436677932739,
+      "val_auc": 0.9527451909329315,
+      "val_ap": 0.42047444199431894,
+      "val_acc": 0.8693410182182774,
+      "val_mrr": 0.6765161975660667
+    },
+    "test": {
+      "auc": 0.9750553772339218,
+      "ap": 0.5327046585463643,
+      "acc": 0.9292163442088479,
+      "mrr": 0.7797929011684633
+    },
+    "run_status": "completed",
+    "checkpoint_sha256": "bb7b182a0103f3fd91b06e033bf0bfc33d43e2487351b5dff84c9df807fa257f",
+    "source_data_sha256": "89cb1e197badb0165e965e707bf690b154298a92c6c064f34b298186db54abdb",
+    "selection": "best validation epoch of this completed training run",
+    "historical_checkpoint_reused": false
+  },
+  "environment": {
+    "torch": "2.2.2",
+    "torch-geometric": "2.6.1",
+    "numpy": "1.23.3"
+  },
+  "files": {
+    "model.pt": {
+      "sha256": "76596e566215cdf61dfeb800e05dc271140772e94f66c54ed6a231a7f8bf90b5",
+      "bytes": 690208702
+    },
+    "parameters.pt": {
+      "sha256": "280b965d8a8ad34c858a86300665e1cf9032ee5dc205a1f92189960ffa966883",
+      "bytes": 4144546
+    },
+    "entities.json": {
+      "sha256": "0ccacc6562089673499c96aff2157204a2cb81949b707b6c1a9f03565627bb64",
+      "bytes": 230
+    }
+  }
+}

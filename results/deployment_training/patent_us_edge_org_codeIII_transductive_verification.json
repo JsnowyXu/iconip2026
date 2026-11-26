@@ -1,0 +1,106 @@
+{
+  "status": "PASS",
+  "metadata": {
+    "num_nodes": 201321,
+    "num_relations": 4,
+    "edge_feature_dim": 4,
+    "history_watermark": 1526918400.0,
+    "observed_events_since_training_snapshot": 0,
+    "snapshot_history": "train_val",
+    "provenance": {
+      "run_directory": "/home/xuxj/2026/iconip-master/results/reproduced/patent_us_edge_org_codeIII_transductive__mrr_topk4_lr7e4__s42",
+      "best_epoch": 12,
+      "monitor_metric": "val_mrr",
+      "best_val": {
+        "epoch": 12,
+        "loss": 0.3188112593764804,
+        "epoch_sec": 387.70988154411316,
+        "val_auc": 0.999677153436997,
+        "val_ap": 0.9908303938388426,
+        "val_acc": 0.9973591382799645,
+        "val_mrr": 0.9966224789266959
+      },
+      "test": {
+        "auc": 0.999658156575239,
+        "ap": 0.9898897287977267,
+        "acc": 0.9973376695840707,
+        "mrr": 0.9966043330623177
+      },
+      "run_status": "completed",
+      "checkpoint_sha256": "477a555ff24fd1b4e9c8df72a63e060696e6218f1b6b45c13921af7b5b6a30c5",
+      "source_data_sha256": "3b586501b4a96b1663daa3fbae2ebfa50af03f9ed74e44c783dc8e11de563970",
+      "selection": "best validation epoch of this completed training run",
+      "historical_checkpoint_reused": false
+    }
+  },
+  "query": {
+    "source_id": 25882,
+    "candidate_ids": [
+      2,
+      5,
+      6,
+      9,
+      10,
+      12,
+      13,
+      15,
+      16,
+      18,
+      20,
+      23,
+      25,
+      29,
+      33,
+      36,
+      40,
+      42,
+      45,
+      46
+    ],
+    "relation_id": 2,
+    "timestamp": 1527523200.0,
+    "top_k": 5
+  },
+  "result": {
+    "source_id": 25882,
+    "relation_id": 2,
+    "timestamp": 1527523200.0,
+    "history_watermark": 1526918400.0,
+    "ranked": [
+      {
+        "node_id": 15,
+        "logit": 4.802015781402588,
+        "sigmoid_score": 0.9918537735939026
+      },
+      {
+        "node_id": 2,
+        "logit": 3.979701519012451,
+        "sigmoid_score": 0.981651782989502
+      },
+      {
+        "node_id": 25,
+        "logit": 3.728313446044922,
+        "sigmoid_score": 0.9765307307243347
+      },
+      {
+        "node_id": 23,
+        "logit": 3.2538909912109375,
+        "sigmoid_score": 0.9628127217292786
+      },
+      {
+        "node_id": 36,
+        "logit": 3.215019702911377,
+        "sigmoid_score": 0.9613955616950989
+      }
+    ]
+  },
+  "checks": [
+    "strict_parameter_and_buffer_load",
+    "checksums",
+    "no_dataset_dependency",
+    "repeatable_readonly_query",
+    "separate_process_cli",
+    "http_rank",
+    "http_invalid_id"
+  ]
+}

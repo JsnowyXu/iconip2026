@@ -1,5 +1,7 @@
 # 将完整 DHC 模型接入其他应用
 
+**2026-11-26 正式交付：8/8 模型均完成训练、验证集选优、完整状态导出、独立 CLI/HTTP 测试和文件验收。请使用 `models/release.json` 的正式模型；第4轮预览仅保留作历史记录。**
+
 本次补齐范围为四个论文数据集的八个任务：Patent-US、AMiner citation、DBLP、THGL-software，各有 inductive/transductive。默认业务模型是 Patent-US transductive 的组织→CodeIII 分类边预测。
 
 ## 确认模型状态
@@ -36,7 +38,7 @@ pip install -e . --no-deps
 ```python
 from inference import DHCTool
 
-tool = DHCTool.from_registry("/absolute/path/models/registry.json", device="cpu")
+tool = DHCTool.from_registry("/absolute/path/models/release.json", device="cpu")
 ```
 
 或者只复制一个模型目录并直接加载，路径与原研究项目无关：
@@ -98,7 +100,7 @@ python tools/package_inference_bundle.py --bundle models/your_task --output depl
 
 模型二进制和完整 ID 表仍按项目约定保留本地，大文件不进入 Git。GitHub 代码仓库不能替代模型文件交付；转移到另一台机器时，须一起复制选定模型目录或 tar.gz，并核对 SHA256。
 
-## 当前可用的真实模型预览
+## 历史接入预览（正式交付不再使用）
 
 正式八任务训练进行期间，可以先使用 `models/preview/patent_us_transductive`，或 `DHCTool.from_registry("models/preview/registry.json")` 接入应用。
 这是本次真实训练第 4 轮的 best-so-far 快照，验证 MRR 日志值为 0.996588，已通过实际独立推理；它的 manifest 明确标记 provisional，不代表 8 个正式模型训练结束，也不复用旧测试指标。

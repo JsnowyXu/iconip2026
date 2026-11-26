@@ -490,3 +490,13 @@ $$rank_i=1+\sum_{j=1}^{20}\mathbb1[s_{ij}^-\ge s_i^+],\quad MRR=\frac1n\sum_i1/r
 `parameters.pt` 保存全部神经网络参数，`model.pt` 保存参数与完整运行状态；`manifest.json` 保存构造参数、特征归一化、文件 SHA256、训练选择与来源数据指纹，`entities.json` 提供可用业务映射。应用通过 `DHCTool.from_bundle` 加载，无需原研究数据和历史 replay。在线观察事件后，也可导出完整会话包并继续一致推理。
 
 真实 Patent-US 第4轮当前最佳预览已经验证，但正式八任务不能因预览可用就标为全部完成。最终可用状态严格以 registry 的 ready 和 delivery 的 complete 为准。详细部署方法见根目录 DEPLOYMENT.md。
+
+## 19. 2026-11-26 八任务正式模型验收
+
+四数据集的八个新训练任务已全部完成。每个任务均按完整训练历史中的 validation MRR 选择最佳 epoch，保存全部神经网络参数，并在 train+validation 历史重放后导出完整静态特征、动态状态、消息字典和事件计数。
+
+八个模型全部通过独立 CLI/HTTP 推理、参数名/形状/有限值检查、文件与归档 SHA256 检查，以及验证历史选优复核。固定索引为 `models/release.json`，逐任务指标见 `models/RELEASE.md`，验收记录为 `repro/deployment_final_acceptance.json`。正式默认模型为 Patent-US transductive 第12轮，验证 MRR=0.9966224789266959，测试 MRR=0.9966043330623177。
+
+另对正式默认模型和较大的 THGL-software transductive v1 归档做了解压后的独立应用测试：只有归档内代码与模型，没有研究数据和训练结果目录，预测与各自验收参考一致。记录见 `repro/deployment_final_application_verification.json`。原第4轮预览保留作历史资料，不再是正式默认入口。
+
+这些结果来自本次新训练与原协议下的评估，不是对旧缺参 checkpoint 的随机补全。Patent-US inductive 测试集仅53个监督事件；静态特征、负采样和划分的既有限制仍见前文，不能将小样本高分解释为普适的预测保证。

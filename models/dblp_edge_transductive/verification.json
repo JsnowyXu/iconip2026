@@ -1,0 +1,106 @@
+{
+  "status": "PASS",
+  "metadata": {
+    "num_nodes": 184938,
+    "num_relations": 2,
+    "edge_feature_dim": 2,
+    "history_watermark": 2023.0,
+    "observed_events_since_training_snapshot": 0,
+    "snapshot_history": "train_val",
+    "provenance": {
+      "run_directory": "/home/xuxj/2026/iconip-master/results/deployment_training/dblp_edge_transductive",
+      "best_epoch": 9,
+      "monitor_metric": "val_mrr",
+      "best_val": {
+        "epoch": 9,
+        "loss": 0.3496790556873206,
+        "epoch_sec": 107.78727889060974,
+        "val_auc": 0.9291467647698075,
+        "val_ap": 0.3229867537604756,
+        "val_acc": 0.9404060902447409,
+        "val_mrr": 0.6012656218143759
+      },
+      "test": {
+        "auc": 0.9004418858277736,
+        "ap": 0.27541660590449857,
+        "acc": 0.9476222995458142,
+        "mrr": 0.4997712537776276
+      },
+      "run_status": "completed",
+      "checkpoint_sha256": "33bdc2e7a62ca07e33de8e9acab7060e9e9c192f68d2f3693af2693ef14b1b33",
+      "source_data_sha256": "daae2d8f116eb32c497a3908f2cc180c4706dfb96471f15fb44d84b8b2a7e998",
+      "selection": "best validation epoch of this completed training run",
+      "historical_checkpoint_reused": false
+    }
+  },
+  "query": {
+    "source_id": 91228,
+    "candidate_ids": [
+      0,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      24,
+      27
+    ],
+    "relation_id": 1,
+    "timestamp": 2024.0,
+    "top_k": 5
+  },
+  "result": {
+    "source_id": 91228,
+    "relation_id": 1,
+    "timestamp": 2024.0,
+    "history_watermark": 2023.0,
+    "ranked": [
+      {
+        "node_id": 13,
+        "logit": -1.3760652542114258,
+        "sigmoid_score": 0.20164166390895844
+      },
+      {
+        "node_id": 0,
+        "logit": -4.8605217933654785,
+        "sigmoid_score": 0.007686894852668047
+      },
+      {
+        "node_id": 24,
+        "logit": -5.719621658325195,
+        "sigmoid_score": 0.0032702225726097822
+      },
+      {
+        "node_id": 21,
+        "logit": -6.939568996429443,
+        "sigmoid_score": 0.0009677495690993965
+      },
+      {
+        "node_id": 5,
+        "logit": -7.172639846801758,
+        "sigmoid_score": 0.0007667062454856932
+      }
+    ]
+  },
+  "checks": [
+    "strict_parameter_and_buffer_load",
+    "checksums",
+    "no_dataset_dependency",
+    "repeatable_readonly_query",
+    "separate_process_cli",
+    "http_rank",
+    "http_invalid_id"
+  ]
+}
